@@ -1,14 +1,14 @@
 {
-  "version": 2,
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "/vercel-api/$1"
+      "source": "/api/scan-and-respond",
+      "destination": "/vercel-api/api/index.py"
     },
     {
-      "source": "/(.*)",
-      "destination": "/public/$1"
+      "source": "/api/(.*)",
+      "destination": "/vercel-api/api/$1"
     }
   ]
 }
+
